@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About — UC App Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="UC App Studio is a founder-led, engineer-run product studio in India — apps, websites and AI systems for clients worldwide.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Geist:wght@300..700&family=Geist+Mono:wght@300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('ucTheme');}catch(e){}if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body id="top">
+
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="logo.png" alt="UC App Studio" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fallback',textContent:'UC'}))"></span>
+      <span class="brand-name">UC App Studio</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="projects.html" class="nav-link">Work</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="process.html" class="nav-link">Process</a></li>
+      <li><a href="studio.html" class="nav-link">Studio</a></li>
+      <li><a href="about.html" class="nav-link active">About</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a href="https://cal.com/parasxgupta" target="_blank" rel="noopener" class="btn btn-line btn-sm nav-cta">Book a call</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span class="mt">Menu</span>
+        <span class="rows"><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="wrap menu-top">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" style="background:var(--dark-text)"></span>
+      <span class="brand-name" style="color:var(--dark-muted)">UC App Studio</span>
+    </a>
+    <button class="menu-close" id="menuClose" aria-label="Close menu">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <ul class="wrap menu-links">
+    <li><a href="index.html#work">Work <span class="meta">01</span></a></li>
+    <li><a href="services.html">Services <span class="meta">02</span></a></li>
+    <li><a href="process.html">Process <span class="meta">03</span></a></li>
+    <li><a href="studio.html">Studio <span class="meta">04</span></a></li>
+    <li><a href="about.html">About <span class="meta">05</span></a></li>
+    <li><a href="contact.html">Contact <span class="meta">06</span></a></li>
+  </ul>
+  <div class="wrap menu-theme">
+    <span>Dark mode</span>
+    <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode" style="border-color:var(--dark-border);color:var(--dark-text)">
+      <svg class="moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+  <div class="wrap menu-foot">
+    <a href="https://cal.com/parasxgupta" target="_blank" rel="noopener" class="btn btn-solid">Book a call <span class="ar">→</span></a>
+    <a href="https://wa.me/917648939688" target="_blank" rel="noopener" class="btn" style="border-color:var(--dark-border);color:var(--dark-text)">WhatsApp</a>
+  </div>
+</div>
+
+<!-- ══ PAGE HERO ══ -->
+<header class="page-hero hero wrap">
+  <p class="hero-label rv"><span class="accent">/ About</span><span>Studio profile</span><span>Est. Bangalore</span></p>
+  <h1 class="display h-xl rv d1" style="line-height:.9">A small, senior team —<br><span class="accent">not a pipeline.</span></h1>
+  <p class="lede rv d2">UC App Studio is a product engineering studio based in India, building for founders and companies worldwide. No account managers, no relay chains — you work directly with the engineers shipping your product.</p>
+  <div class="hero-stats rv d3" style="margin-top:2.5rem;max-width:34rem;text-align:left">
+    <div><dt class="stat-n">20+</dt><dd class="stat-l">apps shipped</dd></div>
+    <div><dt class="stat-n">50+</dt><dd class="stat-l">websites</dd></div>
+    <div><dt class="stat-n">1M+</dt><dd class="stat-l">users reached</dd></div>
+  </div>
+</header>
+
+<!-- ══ WHO WE ARE ══ -->
+<section class="section">
+  <div class="wrap studio-grid">
+    <div class="rv">
+      <p class="kicker">/ Who we are</p>
+      <h2 class="display h-lg">Founder-led. <span class="serif-accent">Engineer-run.</span></h2>
+    </div>
+    <div class="rv d1">
+      <p class="lede">UC App Studio was started by Paras Gupta to fix a specific problem: agencies that sell a pitch and hand the work to a rotating bench of juniors. We stayed small on purpose — every project is scoped, built and shipped by people who've done it before, and every client has a direct line to them.</p>
+      <p class="lede" style="margin-top:1.25rem">Over five years we've shipped 20+ apps and 50+ websites for clients across India, Southeast Asia, the Gulf and North America — spanning fashion, fintech, venture and consumer AI.</p>
+      <div style="margin-top:2rem"><a href="https://cal.com/parasxgupta" target="_blank" rel="noopener" class="btn btn-solid">Book a call <span class="ar">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ VALUES ══ -->
+<section class="section bg-2 rule-top">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="kicker">/ How we work</p>
+        <h2 class="display h-lg">What clients can expect from day one</h2>
+      </div>
+      <p class="lede">The same four commitments on every project, from a one-week site to a year-long platform.</p>
+    </div>
+    <div class="services">
+      <article class="service rv">
+        <p class="service-n">01</p>
+        <h3 class="service-t" style="font-size:1.5rem">Direct engineer access</h3>
+        <p class="service-p">You talk to whoever is writing your code — no account managers or relay chains.</p>
+      </article>
+      <article class="service rv d1">
+        <p class="service-n">02</p>
+        <h3 class="service-t" style="font-size:1.5rem">Fixed, itemized quotes</h3>
+        <p class="service-p">A written scope and price before we start — no surprise line items later.</p>
+      </article>
+      <article class="service rv d2">
+        <p class="service-n">03</p>
+        <h3 class="service-t" style="font-size:1.5rem">Async-friendly by default</h3>
+        <p class="service-p">Weekly check-ins over Google Meet plus a shared WhatsApp thread for anything that can't wait.</p>
+      </article>
+      <article class="service rv d3">
+        <p class="service-n">04</p>
+        <h3 class="service-t" style="font-size:1.5rem">You own everything</h3>
+        <p class="service-p">Source code, credentials and documentation are handed over at launch — full stop.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STUDIOS ══ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="kicker">/ Where we work from</p>
+        <h2 class="display h-lg">Two studios, one team</h2>
+      </div>
+      <p class="lede">Both in India, both on the same calendar and the same codebase.</p>
+    </div>
+    <div class="price-grid rv d1">
+      <div class="price" style="grid-column:span 1">
+        <div class="price-top"><span>Bangalore</span><span class="dur">Karnataka</span></div>
+        <p class="price-n" style="font-size:1.5rem;margin-top:1.5rem">Ejipura</p>
+        <p class="price-p">16, 2nd Cross, Ejipura, Bangalore, Karnataka — 560047</p>
+      </div>
+      <div class="price">
+        <div class="price-top"><span>Indore</span><span class="dur">Madhya Pradesh</span></div>
+        <p class="price-n" style="font-size:1.5rem;margin-top:1.5rem">Sarvanand Nagar</p>
+        <p class="price-p">34, RG Block B, Sarvanand Nagar, Indore, Madhya Pradesh — 452001</p>
+      </div>
+      <div class="price featured">
+        <div class="price-top"><span>Working with us</span><span class="dur">Worldwide</span></div>
+        <p class="price-n" style="font-size:1.5rem;margin-top:1.5rem">Remote by default</p>
+        <p class="price-p">Calls scheduled through Cal.com, hosted on Google Meet, at a time that overlaps your working hours.</p>
+        <a href="process.html" class="btn btn-solid btn-block" style="margin-top:1.75rem">See the process <span class="ar">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="band">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="rv">
+        <p class="kicker">/ Contact us</p>
+        <h2 class="display" style="font-size:clamp(2.4rem,5.4vw,4.5rem);line-height:.9;letter-spacing:-.045em">Tell us what<br>you're <span class="serif-accent">building</span></h2>
+      </div>
+      <div class="rv d1">
+        <p class="lede">We'll give you a straight answer on scope, timeline and cost — then build it.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem">
+          <a href="https://cal.com/parasxgupta" target="_blank" rel="noopener" class="btn btn-solid btn-lg">Book a call <span class="ar">→</span></a>
+          <a href="https://wa.me/917648939688" target="_blank" rel="noopener" class="btn btn-lg" style="border-color:var(--dark-border);color:var(--dark-text)">WhatsApp us</a>
+        </div>
+        <p class="meta" style="margin-top:1.5rem">+91 9630 200 479 · undercost.agency</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="footer-mega wrap"><h2 class="rv"><span>UC App</span> <span class="accent">Studio</span></h2></div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <p class="footer-h">Studio</p>
+        <ul class="footer-list"><li><span style="max-width:14rem;display:block">Product engineering studio — apps, websites and AI systems, built and shipped.</span></li></ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h">Menu</p>
+        <ul class="footer-list">
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h">Offices</p>
+        <ul class="footer-list">
+          <li><span>Bangalore — Ejipura, 560047</span></li>
+          <li><span>Indore — Sarvanand Nagar, 452001</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-h">Contact</p>
+        <ul class="footer-list">
+          <li><a href="tel:+919630200479">+91 9630 200 479</a></li>
+          <li><a href="https://wa.me/917648939688" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://cal.com/parasxgupta" target="_blank" rel="noopener">Book a call</a></li>
+          <li><a href="https://undercost.agency" target="_blank" rel="noopener">undercost.agency</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>© <span id="yr"></span> UC App Studio. Bangalore · Indore, India.</p>
+      <p style="letter-spacing:.3em;text-transform:uppercase;font-size:10px">Apps · Websites · AI</p>
+      <p><a href="#top">Back to top <span class="accent">↑</span></a></p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/917648939688" target="_blank" rel="noopener" class="float-flag" aria-label="Free consultation via WhatsApp">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  Free consultation <i></i>
+</a>
+
+<div class="consult-overlay" id="consultOverlay">
+  <div class="consult-modal" role="dialog" aria-modal="true" aria-labelledby="consultTitle">
+    <button class="consult-close" id="consultClose" aria-label="Close">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <p class="kicker">/ Free consultation</p>
+    <h2 id="consultTitle">Got this far? Let's talk.</h2>
+    <p>Get a free, no-obligation consultation with our engineering team on WhatsApp — we usually reply within minutes.</p>
+    <a href="https://wa.me/917648939688?text=Hi%2C%20I%20want%20a%20free%20consultation" target="_blank" rel="noopener" class="consult-btn">Free consultation on WhatsApp →</a>
+    <div class="consult-note">No spam. No sales calls. Just a chat.</div>
+  </div>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+(function(){
+  const nav = document.getElementById('nav');
+  const bar = document.querySelector('.progress');
+  requestAnimationFrame(()=>nav.classList.add('in'));
+  function onScroll(){
+    nav.classList.toggle('scrolled', window.scrollY > 24);
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? window.scrollY / max : 0) + ')';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+(function(){
+  const menu = document.getElementById('menu');
+  const btn = document.getElementById('menuBtn');
+  const close = document.getElementById('menuClose');
+  function set(open){
+    menu.classList.toggle('open', open);
+    menu.setAttribute('aria-hidden', String(!open));
+    btn.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  btn.addEventListener('click', ()=>set(true));
+  close.addEventListener('click', ()=>set(false));
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>set(false)));
+  document.addEventListener('keydown', e=>{ if(e.key === 'Escape') set(false); });
+})();
+
+(function(){
+document.querySelectorAll('[data-theme-toggle]').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('ucTheme', next); } catch(e){}
+    btn.setAttribute('aria-label', next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  });
+});
+
+const els = document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){ els.forEach(el=>el.classList.add('in')); return; }
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin:'0px 0px -8% 0px', threshold:0.08 });
+  els.forEach(el=>io.observe(el));
+})();
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  const id = a.getAttribute('href');
+  if(id.length < 2) return;
+  a.addEventListener('click', e=>{
+    const t = document.querySelector(id);
+    if(!t) return;
+    e.preventDefault();
+    window.scrollTo({ top:t.getBoundingClientRect().top + window.scrollY - 72, behavior:'smooth' });
+  });
+});
+
+(function(){
+  const overlay = document.getElementById('consultOverlay');
+  const close = document.getElementById('consultClose');
+  const KEY = 'ucConsultPopupShown';
+  let shown = false, armed = false;
+  setTimeout(()=>{ armed = true; }, 8000);
+  function open(){
+    if(shown || sessionStorage.getItem(KEY)) return;
+    shown = true; sessionStorage.setItem(KEY,'1');
+    overlay.classList.add('active'); document.body.style.overflow = 'hidden';
+  }
+  function shut(){ overlay.classList.remove('active'); document.body.style.overflow = ''; }
+  window.addEventListener('scroll', ()=>{ if(armed) open(); }, {passive:true});
+  close.addEventListener('click', shut);
+  overlay.addEventListener('click', e=>{ if(e.target === overlay) shut(); });
+  document.addEventListener('keydown', e=>{ if(e.key === 'Escape') shut(); });
+})();
+</script>
+</body>
+</html>
